@@ -1,0 +1,36 @@
+.mode-selector {
+  display: flex;
+  gap: 0;
+  background: white;
+  border-radius: 25px;
+  padding: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mode-button {
+  padding: 8px 24px;
+  border: none;
+  border-radius: 15px;
+  background: transparent;
+  color: #7F8C8D;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.mode-button:hover:not(:disabled) {
+  color: #2C3E50;
+}
+
+.mode-button.active {
+  background: #FF6B6B;
+  color: white;
+  font-weight: 600;
+}
+
+.mode-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}

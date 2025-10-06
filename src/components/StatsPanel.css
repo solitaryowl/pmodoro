@@ -1,0 +1,187 @@
+.stats-panel {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stats-panel h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2C3E50;
+  margin-bottom: 24px;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.stat-icon.pomodoro {
+  background: #FFE5E5;
+  color: #FF6B6B;
+}
+
+.stat-icon.focus {
+  background: #E5F5F4;
+  color: #4ECDC4;
+  font-size: 14px;
+}
+
+.stat-icon.tasks {
+  background: #E8F5E9;
+  color: #4CAF50;
+  font-size: 14px;
+}
+
+.stat-label {
+  color: #7F8C8D;
+  font-size: 14px;
+}
+
+.divider {
+  height: 1px;
+  background: #E8EDF2;
+  margin: 24px 0;
+}
+
+.weekly-goal {
+  margin-bottom: 24px;
+}
+
+.goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.goal-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2C3E50;
+}
+
+.goal-progress {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4ECDC4;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #E8EDF2;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4ECDC4 0%, #44A08D 100%);
+  transition: width 0.3s ease;
+  border-radius: 4px;
+}
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.week-day {
+  text-align: center;
+}
+
+.day-label {
+  font-size: 10px;
+  color: #7F8C8D;
+  margin-bottom: 4px;
+}
+
+.day-count {
+  background: #E8EDF2;
+  color: #7F8C8D;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.day-count.active {
+  background: #4ECDC4;
+  color: white;
+}
+
+.day-count.today {
+  background: #FF6B6B;
+  color: white;
+}
+
+.view-calendar-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  background: #4ECDC4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.view-calendar-btn:hover {
+  background: #44A08D;
+}
+
+.date-details {
+  margin-top: 16px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  border: 2px solid #E8EDF2;
+}
+
+.date-details h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 8px;
+}
+
+.date-details p {
+  font-size: 13px;
+  color: #7F8C8D;
+  margin-bottom: 12px;
+}
+
+.session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.session-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #F7F9FC;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #2C3E50;
+}

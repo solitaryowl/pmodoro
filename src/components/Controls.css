@@ -1,0 +1,52 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-top: 60px;
+}
+
+.start-button {
+  padding: 16px 48px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #4ECDC4 0%, #44A08D 100%);
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(78, 205, 196, 0.3);
+  transition: all 0.3s ease;
+}
+
+.start-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(78, 205, 196, 0.4);
+}
+
+.start-button:active {
+  transform: translateY(0);
+}
+
+.control-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #E8EDF2;
+  background: white;
+  color: #7F8C8D;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.control-button:hover {
+  border-color: #4ECDC4;
+  color: #4ECDC4;
+}
+
+.control-button svg {
+  width: 24px;
+  height: 24px;
+}

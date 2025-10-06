@@ -1,0 +1,392 @@
+.onboarding-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.onboarding-modal {
+  background: white;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 700px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.onboarding-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.step-indicator {
+  display: flex;
+  gap: 10px;
+}
+
+.step-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.step-dot.active {
+  background: #14b8a6;
+  transform: scale(1.2);
+}
+
+.step-dot.completed {
+  background: #0d9488;
+}
+
+.skip-btn {
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.skip-btn:hover {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.onboarding-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 40px;
+}
+
+.onboarding-content {
+  text-align: center;
+}
+
+.onboarding-content h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+.onboarding-content p {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.onboarding-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.onboarding-benefits {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.benefit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.benefit-icon {
+  font-size: 40px;
+}
+
+.benefit span:last-child {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.methodology-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.method-step {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.method-step:hover {
+  background: #f3f4f6;
+  transform: translateX(5px);
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #14b8a6;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.step-content h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.step-content p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.goal-description {
+  max-width: 500px;
+  margin: 0 auto 40px;
+}
+
+.goal-selector {
+  background: #f9fafb;
+  padding: 40px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.goal-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.goal-number {
+  font-size: 64px;
+  font-weight: bold;
+  color: #14b8a6;
+  line-height: 1;
+}
+
+.goal-label {
+  font-size: 16px;
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+.goal-slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  outline: none;
+  background: #e0e0e0;
+  -webkit-appearance: none;
+  margin-bottom: 24px;
+}
+
+.goal-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #14b8a6;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.goal-slider::-webkit-slider-thumb:hover {
+  background: #0d9488;
+  transform: scale(1.2);
+}
+
+.goal-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #14b8a6;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.goal-slider::-moz-range-thumb:hover {
+  background: #0d9488;
+  transform: scale(1.2);
+}
+
+.goal-presets {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.preset-btn {
+  padding: 12px 24px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.2s;
+}
+
+.preset-btn:hover {
+  border-color: #14b8a6;
+  color: #14b8a6;
+}
+
+.preset-btn.active {
+  background: #14b8a6;
+  border-color: #14b8a6;
+  color: white;
+}
+
+.goal-tip {
+  background: #fff7ed;
+  border-left: 4px solid #f59e0b;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 14px;
+  color: #92400e;
+}
+
+.goal-tip strong {
+  color: #78350f;
+}
+
+.onboarding-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px 30px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.nav-btn {
+  padding: 12px 32px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-btn {
+  background: white;
+  border: 2px solid #e0e0e0;
+  color: #6b7280;
+}
+
+.back-btn:hover:not(:disabled) {
+  border-color: #14b8a6;
+  color: #14b8a6;
+}
+
+.back-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.next-btn {
+  background: #14b8a6;
+  border: 2px solid #14b8a6;
+  color: white;
+}
+
+.next-btn:hover {
+  background: #0d9488;
+  border-color: #0d9488;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(20, 184, 166, 0.3);
+}
+
+@media (max-width: 768px) {
+  .onboarding-modal {
+    width: 95%;
+    max-height: 90vh;
+  }
+
+  .onboarding-header,
+  .onboarding-body,
+  .onboarding-footer {
+    padding: 20px;
+  }
+
+  .onboarding-content h2 {
+    font-size: 24px;
+  }
+
+  .onboarding-benefits {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .goal-selector {
+    padding: 24px;
+  }
+
+  .goal-number {
+    font-size: 48px;
+  }
+
+  .goal-presets {
+    flex-direction: column;
+  }
+
+  .preset-btn {
+    width: 100%;
+  }
+}

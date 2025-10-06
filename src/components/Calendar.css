@@ -1,0 +1,113 @@
+.calendar-view {
+  margin-top: 20px;
+  padding: 16px;
+  background: #F7F9FC;
+  border-radius: 12px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.calendar-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2C3E50;
+}
+
+.calendar-nav {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #7F8C8D;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: color 0.3s ease;
+}
+
+.calendar-nav:hover {
+  color: #4ECDC4;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.weekday-label {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #7F8C8D;
+  padding: 4px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.calendar-day {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 4px;
+}
+
+.calendar-day.empty {
+  background: transparent;
+  cursor: default;
+}
+
+.calendar-day:not(.empty):hover {
+  background: #E8F5F4;
+  transform: scale(1.05);
+}
+
+.calendar-day.today {
+  background: #FFE5E5;
+  border: 2px solid #FF6B6B;
+}
+
+.calendar-day.has-pomodoros {
+  background: #E5F5F4;
+}
+
+.calendar-day.has-pomodoros.today {
+  background: linear-gradient(135deg, #FFE5E5 0%, #E5F5F4 100%);
+}
+
+.day-number {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C3E50;
+  pointer-events: none;
+}
+
+.pomodoro-badge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  background: #4ECDC4;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 4px;
+  border-radius: 4px;
+  min-width: 14px;
+  text-align: center;
+  pointer-events: none;
+}

@@ -1,0 +1,421 @@
+.tasks-panel {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-height: 400px;
+}
+
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.tasks-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2C3E50;
+}
+
+.add-task-button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: #4ECDC4;
+  color: white;
+  font-size: 20px;
+  font-weight: 300;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  line-height: 1;
+}
+
+.add-task-button:hover {
+  background: #44A08D;
+  transform: rotate(90deg);
+}
+
+.task-input-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.task-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 2px solid #E8EDF2;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.task-input::placeholder {
+  color: #A0AEC0;
+  font-size: 13px;
+}
+
+.task-input:focus {
+  border-color: #4ECDC4;
+}
+
+.task-pomodoro-input {
+  width: 50px;
+  padding: 10px 8px;
+  border: 2px solid #E8EDF2;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  text-align: center;
+}
+
+.task-pomodoro-input:focus {
+  border-color: #4ECDC4;
+}
+
+.task-add-btn {
+  padding: 10px 16px;
+  background: #4ECDC4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.task-add-btn:hover {
+  background: #44A08D;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #F7F9FC;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.task-item:hover {
+  background: #EDF1F5;
+}
+
+.task-item.active {
+  background: #E0F7F4;
+  border: 2px solid #4ECDC4;
+  padding: 10px;
+}
+
+.task-item.active::before {
+  content: '🔄';
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 16px;
+}
+
+.task-item.completed-task {
+  opacity: 0.6;
+}
+
+.task-checkbox-container {
+  flex-shrink: 0;
+}
+
+.task-checkbox {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #E8EDF2;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.task-checkbox:hover {
+  border-color: #4ECDC4;
+}
+
+.task-checkbox.checked {
+  background: #4CAF50;
+  border-color: #4CAF50;
+}
+
+.checkmark {
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.task-content {
+  flex: 1;
+}
+
+.task-title {
+  font-size: 14px;
+  color: #2C3E50;
+  margin-bottom: 4px;
+}
+
+.task-title.completed {
+  text-decoration: line-through;
+  color: #7F8C8D;
+}
+
+.task-meta {
+  font-size: 12px;
+  color: #7F8C8D;
+}
+
+.task-count-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFE5E5;
+  color: #FF6B6B;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Empty State Styles */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.empty-state-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.8;
+}
+
+.empty-state h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  color: #7F8C8D;
+  margin-bottom: 32px;
+  max-width: 300px;
+}
+
+.empty-state-tips {
+  width: 100%;
+  background: #F7F9FC;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.tip-header {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C3E50;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.example-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.example-task-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: white;
+  border: 2px solid #E8EDF2;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.example-task-btn:hover {
+  border-color: #4ECDC4;
+  background: #F0FFFE;
+  transform: translateX(4px);
+}
+
+.example-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.example-text {
+  flex: 1;
+  font-size: 13px;
+  color: #2C3E50;
+  font-weight: 500;
+}
+
+.example-count {
+  font-size: 12px;
+  color: #7F8C8D;
+  background: #FFE5E5;
+  padding: 4px 8px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.add-first-task-btn {
+  padding: 12px 24px;
+  background: #4ECDC4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-first-task-btn:hover {
+  background: #44A08D;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(78, 205, 196, 0.3);
+}
+
+/* Task Actions */
+.task-actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.task-item:hover .task-actions {
+  opacity: 1;
+}
+
+.task-action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.task-action-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  transform: scale(1.1);
+}
+
+/* Task Edit Mode */
+.task-edit-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-edit-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #4ECDC4;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.task-edit-pomodoros {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.task-edit-pomodoros label {
+  color: #2C3E50;
+  font-weight: 500;
+}
+
+.pomodoro-input {
+  width: 60px;
+  padding: 6px 8px;
+  border: 2px solid #E8EDF2;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+}
+
+.pomodoro-input:focus {
+  border-color: #4ECDC4;
+}
+
+.task-edit-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.save-edit-btn,
+.cancel-edit-btn {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.save-edit-btn {
+  background: #4ECDC4;
+  color: white;
+}
+
+.save-edit-btn:hover {
+  background: #44A08D;
+}
+
+.cancel-edit-btn {
+  background: #E8EDF2;
+  color: #2C3E50;
+}
+
+.cancel-edit-btn:hover {
+  background: #D1D9E0;
+}
